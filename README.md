@@ -27,7 +27,7 @@ Final-year Artificial Intelligence student in Jordan, graduating in 2027. I buil
 - Microsoft Certified: Azure AI Fundamentals (AI-900), May 2026
 - Microsoft Certified: Azure Data Fundamentals (DP-900), May 2026, score 1000/1000
 - Microsoft Certified: Azure Fundamentals (AZ-900), May 2026
-- Python for Data Science & AI, IBM on Coursera
+- [Python for Data Science & AI](https://www.coursera.org/verify/AYGCE5C987R7), IBM on Coursera, March 2026
 
 ### What I use
 
