@@ -1,6 +1,6 @@
 # Wael Fasfous
 
-Final-year Artificial Intelligence student in Jordan, graduating in 2027. I build Android apps, Windows software and Roblox games, and I ship them to real users.
+Final-year Artificial Intelligence student at Zarqa University in Jordan, graduating in 2027. I build Android apps, Windows software and Roblox games, and I ship them to real users.
 
 ### Released
 
@@ -32,3 +32,7 @@ Final-year Artificial Intelligence student in Jordan, graduating in 2027. I buil
 ### What I use
 
 TypeScript, React, React Native, Python, C#/.NET, C++, Rust, Luau, PowerShell, SQL, Cloudflare Workers, Supabase, Azure.
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/waelfasfous/) · [waeleyad@hotmail.com](mailto:waeleyad@hotmail.com)
